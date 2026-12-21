@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Palette — from brand.md */
+  --color-ink: #161616;
+  --color-graphite: #2B2B2B;
+  --color-blueprint: #2347C8;
+  --color-blueprint-light: #8FA8FF;
+  --color-blueprint-mist: #E8EDFB;
+  --color-paper: #FAF8F3;
+  --color-stone: #F0EDE6;
+  --color-night: #101010;
+  --color-night-raised: #1C1C1C;
+  --color-slate: #5F5C55;
+  --color-ash: #ADA9A0;
+  --color-hairline: #DDD8CC;
+  --color-hairline-dark: #2E2E2E;
+
+  /* Supporting semantic colors */
+  --color-success: #1F7A4D;
+  --color-error: #B3261E;
+  --color-warning: #9A6200;
+
+  /* Typography */
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Elevation */
+  --shadow-stage: 0 8px 24px rgba(22, 22, 22, 0.08);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F3;
+    color: #161616;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2347C8;
+    outline-offset: 2px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: #8FA8FF;
+  }
+}
+
+/* Faint architectural drafting grid (low contrast, hero/selected stages only) */
+.drafting-grid {
+  background-image:
+    linear-gradient(to right, rgba(22, 22, 22, 0.042) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 22, 22, 0.042) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.drafting-dots {
+  background-image: radial-gradient(rgba(22, 22, 22, 0.11) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Slow, smooth preview scroll inside portfolio browser windows on hover */
+.preview-scroll-img {
+  transform: translateY(0%);
+  transition: transform 7s cubic-bezier(0.25, 0.1, 0.25, 1);
+  will-change: transform;
+}
+
+.group:hover .preview-scroll-img,
+.group:focus-within .preview-scroll-img {
+  transform: translateY(var(--scroll-shift, -30%));
+}
+
+/* Scrollbar styling for horizontal portfolio rail on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Entrance fade-up using compositor-only transform + opacity */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  animation: heroFadeUp 600ms cubic-bezier(0, 0, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .preview-scroll-img {
+    transition: none;
+    transform: none !important;
+  }
+  .animate-hero-in {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
