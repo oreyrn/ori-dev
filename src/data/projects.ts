@@ -42,8 +42,8 @@ export const BUSINESS = {
   name: 'ORI DEV',
   descriptor: 'Web Architecture',
   owner: 'Orearabetse Setaka',
-  whatsappDisplay: '082 410 4035',
-  whatsappNumber: '27824104035',
+  whatsappDisplay: '069 420 8878',
+  whatsappNumber: '27694208878',
   location: 'South Africa',
   defaultWhatsAppMessage:
     "Hi ORI DEV, I'm interested in getting a website for my business. I'd like to discuss my requirements.",

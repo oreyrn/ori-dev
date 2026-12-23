@@ -260,7 +260,7 @@ Used only for enlarged screenshots. White surface, 10px radius, shadow token, di
 **None at launch.** No client testimonials exist for the demos and none may be invented. Reserve a component that can later hold a short quote, name, business and a link to the live site, but do not render it until real testimonials exist.
 
 ### Footer
-Night background. Symbol and short descriptor, navigation links, WhatsApp contact (`082 410 4035`), a one-line honesty note about demos, copyright `[YEAR]`. A large, low-contrast symbol watermark may sit bottom right.
+Night background. Symbol and short descriptor, navigation links, WhatsApp contact (`069 420 8878`), a one-line honesty note about demos, copyright `[YEAR]`. A large, low-contrast symbol watermark may sit bottom right.
 
 ### Interaction states
 - **Hover:** subtle (colour or underline change, 120ms). **Focus:** always visible, 2px Blueprint Blue (Blueprint Light on dark). **Disabled:** 40% opacity.
@@ -424,7 +424,7 @@ Keep descriptions strictly factual and limited to what is visible. Do not add re
 
 **Goal:** get a small business owner to send a first message, easily.
 
-- **Primary channel: WhatsApp** (most natural for South African small businesses): a prominent button using the number **082 410 4035** (`https://wa.me/27824104035`) and a prefilled opening message such as "Hi ORI DEV, I'd like to talk about a website for my business."
+- **Primary channel: WhatsApp** (most natural for South African small businesses): a prominent button using the number **069 420 8878** (`https://wa.me/27694208878`) and a prefilled opening message such as "Hi ORI DEV, I'd like to talk about a website for my business."
 - **Secondary:** short enquiry form (name, phone or email, business type, a sentence about what they need). *No email address or separate phone line is listed at launch.*
 - **Placement:** a contact action in the header, hero, after services, after the portfolio, in the final contact band, in the footer, and as a sticky bottom bar on mobile.
 - **Hierarchy in the contact section:** the WhatsApp button first and largest, then the form. (Service area and operating hours are omitted as irrelevant to this business.)
@@ -463,7 +463,7 @@ The portfolio is the proof. Six distinct demos, each shown in the visitor's nati
 ## Appendix: Supplied Asset Reference & Business Details
 
 - **Owner:** Orearabetse Setaka
-- **WhatsApp:** `082 410 4035` (`https://wa.me/27824104035`)
+- **WhatsApp:** `069 420 8878` (`https://wa.me/27694208878`)
 - **Email / Phone / Service Area / Operating Hours:** Omitted at launch.
 - **Pricing:** Request a quote.
 - **ORI DEV logo, off-white version:** full lockup on an off-white ground (about 3:2 landscape).

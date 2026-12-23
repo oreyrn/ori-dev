@@ -34,9 +34,9 @@ test('getAdjacentProjectId wraps smoothly forward and backward', () => {
   );
 });
 
-test('buildWhatsAppUrl targets 27824104035 with URL-encoded message', () => {
+test('buildWhatsAppUrl targets 27694208878 with URL-encoded message', () => {
   const url = buildWhatsAppUrl("Hi ORI DEV, let's chat!");
-  assert.ok(url.startsWith('https://wa.me/27824104035?text='));
+  assert.ok(url.startsWith('https://wa.me/27694208878?text='));
   assert.ok(url.includes(encodeURIComponent("Hi ORI DEV, let's chat!")));
 });
 
