@@ -5,6 +5,7 @@ import AboutAndServices from './components/AboutAndServices';
 import Portfolio from './components/Portfolio';
 import ProjectModal from './components/ProjectModal';
 import ProcessAndWhy from './components/ProcessAndWhy';
+import Pricing from './components/Pricing';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import MobileStickyBar from './components/MobileStickyBar';
@@ -29,33 +30,27 @@ export default function App() {
 
     if (sections.length === 0) return;
 
-    const handleScrollTop = () => {
+    const updateActiveSection = () => {
       if (window.scrollY < 260) {
         setActiveSection('');
+        return;
       }
+      const marker = 180;
+      let current = '';
+      for (const sec of sections) {
+        if (sec.getBoundingClientRect().top <= marker) {
+          current = sec.id;
+        }
+      }
+      setActiveSection(current);
     };
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (window.scrollY < 260) return;
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target.id) {
-          setActiveSection(visible[0].target.id);
-        }
-      },
-      {
-        rootMargin: '-20% 0px -55% 0px',
-        threshold: [0.1, 0.25, 0.5],
-      }
-    );
-
-    sections.forEach((sec) => observer.observe(sec));
-    window.addEventListener('scroll', handleScrollTop, { passive: true });
+    updateActiveSection();
+    window.addEventListener('scroll', updateActiveSection, { passive: true });
+    window.addEventListener('resize', updateActiveSection, { passive: true });
     return () => {
-      observer.disconnect();
-      window.removeEventListener('scroll', handleScrollTop);
+      window.removeEventListener('scroll', updateActiveSection);
+      window.removeEventListener('resize', updateActiveSection);
     };
   }, []);
 
@@ -89,6 +84,7 @@ export default function App() {
           onSelectProject={(project) => setSelectedProjectId(project.id)}
         />
         <ProcessAndWhy />
+        <Pricing />
         <Contact />
       </main>
 

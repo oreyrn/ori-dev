@@ -111,7 +111,13 @@ export default function Contact() {
                   Pricing
                 </p>
                 <p className="mt-1 text-[#ADA9A0]">
-                  Quoted per project based on what your business needs.
+                  <a
+                    href="#pricing"
+                    className="underline underline-offset-4 decoration-[#2E2E2E] transition-colors hover:text-[#FAF8F3] hover:decoration-[#8FA8FF]"
+                  >
+                    R700 once-off Starter Website
+                  </a>{' '}
+                  · Optional Website Care at R150/month.
                 </p>
               </div>
               <div>

@@ -45,6 +45,13 @@ export function buildWhatsAppUrl(
   return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(trimmed)}`;
 }
 
+export function buildPackageWhatsAppUrl(
+  packageMessage: string,
+  phoneNumber: string = BUSINESS.whatsappNumber
+): string {
+  return buildWhatsAppUrl(packageMessage, phoneNumber);
+}
+
 export function formatEnquiryWhatsAppMessage(values: EnquiryFormValues): string {
   const lines = [
     "Hi ORI DEV, I'd like to enquire about a website for my business.",

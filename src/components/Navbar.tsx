@@ -14,6 +14,7 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'services', label: 'Services', href: '#services' },
   { id: 'work', label: 'Our work', href: '#work' },
   { id: 'process', label: 'Process', href: '#process' },
+  { id: 'pricing', label: 'Pricing', href: '#pricing' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
@@ -79,7 +80,7 @@ export default function Navbar({ activeSection }: NavbarProps) {
           {/* Zone 2: Concise single-line navigation links */}
           <nav
             aria-label="Primary navigation"
-            className="hidden md:flex items-center gap-7 lg:gap-8"
+            className="hidden md:flex items-center gap-5 lg:gap-8"
           >
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.id;
@@ -87,7 +88,7 @@ export default function Navbar({ activeSection }: NavbarProps) {
                 <a
                   key={item.id}
                   href={item.href}
-                  className={`relative py-2 text-[15px] font-medium tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-150 ${
+                  className={`relative py-2 text-[14px] lg:text-[15px] font-medium tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-150 ${
                     isActive
                       ? 'text-[#161616]'
                       : 'text-[#5F5C55] hover:text-[#161616]'

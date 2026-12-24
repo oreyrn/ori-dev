@@ -81,8 +81,8 @@ export default function AboutAndServices() {
               </h2>
             </div>
             <p className="max-w-[38ch] text-[16px] leading-[1.6] text-[#5F5C55]">
-              Pricing is quoted per project based on what your business needs —
-              no hidden packages or confusing jargon.
+              Clear upfront pricing for the Starter Website and optional Website
+              Care add-on below — additional changes are quoted separately.
             </p>
           </div>
 
@@ -135,15 +135,15 @@ export default function AboutAndServices() {
 
           <div className="mt-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
             <p className="text-[14px] text-[#5F5C55]">
-              Request a quote tailored to your business. Additional digital
-              services may follow in future.
+              See the Starter Website (R700 once-off) and optional Website Care
+              (R150/month) below.
             </p>
             <div className="flex flex-wrap items-center gap-5">
               <a
-                href="#contact"
+                href="#pricing"
                 className="group inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2347C8] underline underline-offset-4 decoration-1 transition-all hover:decoration-2"
               >
-                <span>Tell us about your business</span>
+                <span>View pricing</span>
                 <ArrowRight
                   className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-[3px]"
                   aria-hidden="true"

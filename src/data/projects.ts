@@ -446,11 +446,11 @@ export const SERVICES: ServiceItem[] = [
     index: '02',
     title: 'Website hosting',
     summary:
-      'Once your website is ready, it needs a reliable home online. We handle hosting as part of an ongoing arrangement so you never have to deal with server dashboards, renewals, or technical setup yourself.',
+      'Once your website is ready, it needs a reliable home online. We deploy and configure your site on Cloudflare Pages so you never have to deal with server dashboards or technical setup yourself.',
     glossary:
       'Hosting: where your website lives on the internet so customers can find and open it anytime.',
     included: [
-      'Website setup and ongoing online hosting arrangement',
+      'Website deployment and hosting setup on Cloudflare Pages',
       'Domain connection assistance when you have a domain ready',
       'Plain-language support instead of technical jargon',
     ],
